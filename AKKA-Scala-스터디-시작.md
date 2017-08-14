@@ -1,6 +1,6 @@
 1. 예제소스 받기: git clone https://github.com/gilbutITBook/006877
 
-2. JAR 패키징: set assembly
+2. JAR 패키징: sbt assembly
 
 3. JAR 실행: java -jar target/scala-2.12/goticks-assembly-1.0.jar
 
