@@ -30,4 +30,4 @@
 
 3. 로그인: heroku login
 
-4. App 생성: heroku create <= 여기에서부터 막히네... (foreman 을 설치한 후에도 MODULE_NOT_FOUND: Cannot find module 'foreman/lib/procfile.js' 에러 발생. PATH 는 제대로 잡혀있는거 같은데...)
+4. App 생성: heroku local <= 여기에서부터 막히네... (foreman 을 설치한 후에도 MODULE_NOT_FOUND: Cannot find module 'foreman/lib/procfile.js' 에러 발생. PATH 는 제대로 잡혀있는거 같은데...)
