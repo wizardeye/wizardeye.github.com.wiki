@@ -30,4 +30,11 @@
 
 3. 로그인: heroku login
 
-4. App 생성: heroku local <= 여기에서부터 막히네... (foreman 을 설치한 후에도 MODULE_NOT_FOUND: Cannot find module 'foreman/lib/procfile.js' 에러 발생. PATH 는 제대로 잡혀있는거 같은데...)
+4. App 생성: heroku local <= 집에서는 되는데, 에어에서는 실패. (foreman lib 관련 오류)
+
+5. git push 실패 
+<= seok-2:AKKAStudy seokki$ git subtree  push --prefix  chapter-up-and-running heroku master
+git push using:  heroku master
+remote: !11 (10)Invalid path.
+remote: !	Syntax is: https://git.heroku.com/<app>.git where <app> is your app's name.
+fatal: repository 'https://git.heroku.com/mysterious-plateau-67509/' not found
