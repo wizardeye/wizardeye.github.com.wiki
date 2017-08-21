@@ -41,3 +41,24 @@
 8. git subtree push --prefix chapter-up-and-running heroku master
 
 ### 결과 ###
+
+1. heroku 에서 App 실행
+
+`seok-2:AKKAStudy seokki$ git subtree push --prefix chapter-up-and-running herokuFoo master`
+`git push using:  herokuFoo master`
+`Counting objects: 454, done.`
+`Delta compression using up to 4 threads.`
+`Compressing objects: 100% (341/341), done.`
+`Writing objects: 100% (454/454), 19.92 MiB | 592.00 KiB/s, done.`
+`Total 454 (delta 131), reused 49 (delta 13)`
+`remote: Compressing source files... done.`
+`remote: Building source:`
+`remote: `
+`remote: -----> Scala app detected`
+`remote: -----> Installing OpenJDK 1.8... done`
+`remote: -----> Priming Ivy cache... done`
+`remote: -----> Running: sbt compile stage`
+
+2. http POST https://dry-lowlands-27961.herokuapp.com/events/RHCP tickets:=250
+
+3. http POST https://dry-lowlands-27961.herokuapp.com/events/RHCP/tickets tickets:=4
