@@ -32,9 +32,12 @@
 
 4. App 생성: heroku local <= 집에서는 되는데, 에어에서는 실패. (foreman lib 관련 오류)
 
-5. git push 실패 
-<= seok-2:AKKAStudy seokki$ git subtree  push --prefix  chapter-up-and-running heroku master
-git push using:  heroku master
-remote: !11 (10)Invalid path.
-remote: !	Syntax is: https://git.heroku.com/<app>.git where <app> is your app's name.
-fatal: repository 'https://git.heroku.com/mysterious-plateau-67509/' not found
+5. 원격저장소 추가(root 에서): git remote add heroku https://git.heroku.com/dry-lowlands-27961.git
+
+6. git init
+
+7. git add chapter-up-and-running
+
+8. git subtree push --prefix chapter-up-and-running heroku master
+
+### 결과 ###
