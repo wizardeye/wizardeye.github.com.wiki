@@ -30,7 +30,8 @@
 
 3. 로그인: heroku login
 
-4. App 생성: heroku local <= 집에서는 되는데, 에어에서는 실패. (foreman lib 관련 오류)
+4. heroku create
+   heroku local <= 웹에 배포하기 전 로컬에서 구동 테스트
 
 5. 원격저장소 추가(root 에서): git remote add heroku https://git.heroku.com/dry-lowlands-27961.git
 
