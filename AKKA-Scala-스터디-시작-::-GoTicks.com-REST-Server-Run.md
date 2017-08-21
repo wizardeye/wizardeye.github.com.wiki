@@ -31,15 +31,16 @@
 3. 로그인: heroku login
 
 4. heroku create
-   heroku local <= 웹에 배포하기 전 로컬에서 구동 테스트
 
-5. 원격저장소 추가(root 에서): git remote add heroku https://git.heroku.com/dry-lowlands-27961.git
+5. heroku local <= 웹에 배포하기 전 로컬에서 구동 테스트
 
-6. git init
+6. 원격저장소 추가(root 에서): git remote add heroku https://git.heroku.com/dry-lowlands-27961.git
 
-7. git add chapter-up-and-running
+7. git init
 
-8. git subtree push --prefix chapter-up-and-running heroku master
+8. git add chapter-up-and-running
+
+9. git subtree push --prefix chapter-up-and-running heroku master
 
 ### 결과 ###
 
