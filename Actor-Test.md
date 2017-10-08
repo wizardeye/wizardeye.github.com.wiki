@@ -1,6 +1,7 @@
 set based scala test를 만드는게 여간 어려웠는데...
 
 결국 sbt template를 사용하면 끝날 문제였다. http://www.scala-sbt.org/1.0/docs/sbt-new-and-Templates.html
+
 prompt>> set new akka/akka-scala-seed.g8
 
 괜히 build.sbt, dependencies.scala 요딴것들 보고 수작업으로 관련 내용을 작성했는데, 무슨 이유였는지 모르겠지만 모두 akka 라이브러리를 import 하는게 실패했다.
