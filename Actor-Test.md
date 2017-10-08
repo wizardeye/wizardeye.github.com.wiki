@@ -5,7 +5,7 @@ prompt>> set new akka/akka-scala-seed.g8
 
 괜히 build.sbt, dependencies.scala 요딴것들 보고 수작업으로 관련 내용을 작성했는데, 무슨 이유였는지 모르겠지만 모두 akka 라이브러리를 import 하는게 실패했다.
 
-1주일 넘게 끈 set scalatest 를 결국 실행 성공하였다. 이얏호 ^^
+1주일 넘게 끈 scalatest 를 결국 실행 성공하였다. 이얏호 ^^
 
 [IJ]> testOnly aia.testdriven.SilentActor01Test
 [info] Compiling 2 Scala sources to /Users/seokki/workspace/sbtEx/ls/target/scala-2.12/test-classes...
